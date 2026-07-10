@@ -62,5 +62,3 @@ El programa ejecutable permite modificar la variable de control interna para eva
 | **2 (Modificación)** | Busca un ID específico (ej. `10`). Si existe lo actualiza, de lo contrario notifica que el ID no se encuentra en la base de datos. |
 | **3 (Listar Todo)**| Devuelve y muestra todos los registros de la tabla ordenados por el ID del empleado. |
 | **4 (Listar N Filas)**| Limita la consulta y muestra como máximo 2 registros ordenados de la tabla. |
-| **3 (Listar Todo)**| [cite_start]Devuelve y muestra todos los registros de la tabla ordenados por el ID del empleado[cite: 112]. |
-| **4 (Listar N Filas)**| [cite_start]Limita la consulta y muestra como máximo 2 registros ordenados de la tabla[cite: 112]. |
